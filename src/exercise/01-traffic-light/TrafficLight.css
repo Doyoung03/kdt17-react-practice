@@ -16,6 +16,7 @@ body {
   min-height: 100dvh;
   gap: 24px;
   background-color: #f1f5f9;
+  transition: background-color 0.3s;
 }
 
 .traffic-app h1 {
@@ -63,6 +64,7 @@ body {
   color: #334155;
   font-size: 24px;
   font-weight: 700;
+  transition: color 0.3s;
 }
 
 .actions {
@@ -87,4 +89,28 @@ body {
 
 .actions button:active {
   transform: scale(0.96);
+}
+
+/*포인트 추가*/
+.traffic-app.red {
+  background-color: #ff48481a;
+}
+
+.traffic-app.red .message {
+  color: #ff4848;
+}
+
+.traffic-app.yellow {
+  background-color: #ffce361a;
+}
+
+.traffic-app.yellow .message {
+  color: #d9a000;
+}
+
+.traffic-app.green {
+  background-color: #36dc751a;
+}
+.traffic-app.green .message {
+  color: #24b35a;
 }

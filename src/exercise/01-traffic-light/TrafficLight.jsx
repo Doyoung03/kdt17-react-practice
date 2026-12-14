@@ -33,7 +33,7 @@ function TrafficLight() {
   }
 
   return (
-    <main className="traffic-app">
+    <main className={`traffic-app ${light}`}>
       <h1>TRAFFIC LIGHT</h1>
 
       <div className="traffic-light">
