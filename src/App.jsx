@@ -1,7 +1,7 @@
-import Trafficlight from "./exercise/01-traffic-light/TrafficLight";
+import Battery from "./exercises/02-battery/Battery.jsx";
 
 function App() {
-  return <Trafficlight />;
+  return <Battery />;
 }
 
 export default App;
